@@ -87,7 +87,7 @@ onUnmounted(() => {
         <a href="#contact">Contact</a>
       </div>
       <a
-        href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+        href="https://drive.google.com/file/d/1O3K334UhfEOGxKWYMK5GGp405sX7Tlqh/view?usp=sharing"
         target="_blank"
         download="Farhan_Ramadhan_Resume.pdf"
         class="btn btn-outline"
@@ -171,12 +171,11 @@ onUnmounted(() => {
                 >August 2025 - Present | Kecerdasan Data Indonesia</span
               >
               <p>
-                Developed a SaaS web application from scratch using
-                Vue.js 3, focusing on building a scalable and maintainable
-                frontend architecture to support long-term product growth.
-                Designed and implemented reusable UI components and modular
-                structures to accelerate development and ensure consistency
-                across features.
+                Developed a SaaS web application from scratch using Vue.js 3,
+                focusing on building a scalable and maintainable frontend
+                architecture to support long-term product growth. Designed and
+                implemented reusable UI components and modular structures to
+                accelerate development and ensure consistency across features.
               </p>
             </div>
           </div>
@@ -251,9 +250,28 @@ onUnmounted(() => {
               <div class="project-tech">
                 <span>Next.js</span><span>Solidity</span>
               </div>
-              <a href="https://luxy-ui.vercel.app/" target="_blank" class="project-link">
-                View Project 
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <a
+                href="https://luxy-ui.vercel.app/"
+                target="_blank"
+                class="project-link"
+              >
+                View Project
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
             </div>
           </div>
@@ -275,9 +293,28 @@ onUnmounted(() => {
               <div class="project-tech">
                 <span>Laravel</span><span>MySQL</span>
               </div>
-              <a href="https://sharpmapping.com/" target="_blank" class="project-link">
-                View Project 
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <a
+                href="https://sharpmapping.com/"
+                target="_blank"
+                class="project-link"
+              >
+                View Project
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  ></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
             </div>
           </div>
@@ -513,7 +550,10 @@ onUnmounted(() => {
                   class="social-icon-img"
                 />
               </a>
-              <a href="https://www.linkedin.com/in/farhanram" class="social-btn">
+              <a
+                href="https://www.linkedin.com/in/farhanram"
+                class="social-btn"
+              >
                 <img
                   src="./assets/linkedin.png"
                   alt="LinkedIn"
