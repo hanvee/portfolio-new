@@ -87,7 +87,7 @@ onUnmounted(() => {
         <a href="#contact">Contact</a>
       </div>
       <a
-        href="https://drive.google.com/file/d/1O3K334UhfEOGxKWYMK5GGp405sX7Tlqh/view?usp=sharing"
+        href="https://drive.google.com/file/d/1Et0piqOSL2nRG1-dAie6wu--fVeykA6j/view?usp=sharing"
         target="_blank"
         download="Farhan_Ramadhan_Resume.pdf"
         class="btn btn-outline"
