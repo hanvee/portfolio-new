@@ -105,9 +105,8 @@ onUnmounted(() => {
           <h1 class="name">Farhan Ramadhan</h1>
           <h2 class="title">Software Developer</h2>
           <p class="bio">
-            Fullstack developer crafting scalable, high-performance web
-            applications—from intuitive frontend experiences to robust backend
-            systems.
+            Crafting scalable web applications with seamless user experiences
+            and reliable backend systems.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">View My Work</a>
@@ -166,14 +165,13 @@ onUnmounted(() => {
           <div class="timeline-item fade-in-up">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <h3>Front End Developer</h3>
+              <h3>Software Engineer</h3>
               <span class="timeline-date"
                 >August 2025 - Present | Kecerdasan Data Indonesia</span
               >
               <p>
-                Developed a SaaS web application from scratch using Vue.js 3,
-                focusing on building a scalable and maintainable frontend
-                architecture to support long-term product growth. Designed and
+                Developed a SaaS web application using Vue.js 3 with a focus on
+                scalable and maintainable frontend architecture. Designed and
                 implemented reusable UI components and modular structures to
                 accelerate development and ensure consistency across features.
               </p>
