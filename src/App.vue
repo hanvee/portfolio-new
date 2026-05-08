@@ -103,7 +103,7 @@ onUnmounted(() => {
         <div class="hero-text fade-in-up">
           <p class="greeting">Hi, I'm</p>
           <h1 class="name">Farhan Ramadhan</h1>
-          <h2 class="title">Software Developer</h2>
+          <h2 class="title">Software Engineer</h2>
           <p class="bio">
             Crafting scalable web applications with seamless user experiences
             and reliable backend systems.
@@ -122,7 +122,7 @@ onUnmounted(() => {
           <div class="about-text">
             <h2 class="section-title fade-in-up">About Me</h2>
             <p>
-              I am an experienced Software Developer with a robust focus on Web
+              I am an experienced Software Engineer with a robust focus on Web
               Development. I am proficient in engineering both scalable backend
               systems and intuitive, dynamic frontend interfaces.
             </p>
@@ -203,7 +203,7 @@ onUnmounted(() => {
               <p>
                 Assisted in developing and maintaining web application features
                 using modern frontend technologies, while collaborating with
-                senior developers to learn and apply best practices in software
+                senior Engineers to learn and apply best practices in software
                 development and code structure.
               </p>
             </div>
